@@ -4,9 +4,7 @@
 ![Foco SUAS](https://img.shields.io/badge/Foco-CRAS%20e%20Unidades%20do%20SUAS-009739.svg)
 ![Node.js](https://img.shields.io/badge/Node.js-18%2B-339933.svg)
 ![Armazenamento](https://img.shields.io/badge/Dados-Excel%20Local%20(.xlsx)-217346.svg)
-<!-- Após vincular a release v1.0.0 ao Zenodo, substitua XXXXXXX pelo número do seu DOI e descomente a linha abaixo:
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
--->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25304551.svg)](https://doi.org/10.5281/zenodo.25304551)
 
 O **SUAS_CADASTRO** é um sistema web **gratuito e de código aberto** para cadastro e gestão de participantes do **Serviço de Convivência e Fortalecimento de Vínculos (SCFV)** no âmbito do **Sistema Único de Assistência Social (SUAS)**.
 
@@ -111,7 +109,7 @@ SUAS_CADASTRO/
 Se você utilizar ou adaptar o **SUAS_CADASTRO** em seu CRAS, Secretaria de Assistência Social ou trabalho acadêmico, utilize a referência abaixo (também disponível no botão **"Cite this repository"** do GitHub via [`CITATION.cff`](CITATION.cff)):
 
 ### Padrão ABNT (NBR 6023:2018)
-> DANTAS, Jefferson Carvalho. **SUAS_CADASTRO (SCFV)**: Sistema Aberto de Cadastro e Gestão do Serviço de Convivência e Fortalecimento de Vínculos para Unidades CRAS do SUAS. Versão 1.0.0. Santo Amaro do Maranhão: CRAS; Zenodo, 2026. Software. Disponível em: https://github.com/jeffersondantas1982/SUAS_CADASTRO. DOI: `https://doi.org/10.5281/zenodo.XXXXXXX` *(substituir após emissão do DOI no Zenodo)*.
+> DANTAS, Jefferson Carvalho. **SUAS_CADASTRO (SCFV)**: Sistema Aberto de Cadastro e Gestão do Serviço de Convivência e Fortalecimento de Vínculos para Unidades CRAS do SUAS. Versão 1.0.0. Santo Amaro do Maranhão: CRAS; Zenodo, 2026. Software. DOI: https://doi.org/10.5281/zenodo.25304551. Disponível em: https://github.com/jeffersondantas1982/SUAS_CADASTRO.
 
 ### BibTeX
 ```bibtex
@@ -122,7 +120,7 @@ Se você utilizar ou adaptar o **SUAS_CADASTRO** em seu CRAS, Secretaria de Assi
   year         = {2026},
   publisher    = {Zenodo},
   url          = {https://github.com/jeffersondantas1982/SUAS_CADASTRO},
-  doi          = {10.5281/zenodo.XXXXXXX}
+  doi          = {10.5281/zenodo.25304551}
 }
 ```
 

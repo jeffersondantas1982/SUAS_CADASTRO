@@ -3,6 +3,7 @@ message: "Se você utilizar ou adaptar o SUAS_CADASTRO (Sistema de Cadastro SCFV
 title: "SUAS_CADASTRO (SCFV): Sistema Aberto de Cadastro e Gestão do Serviço de Convivência e Fortalecimento de Vínculos para Unidades CRAS do SUAS"
 type: software
 version: "1.0.0"
+doi: "10.5281/zenodo.25304551"
 date-released: "2026-12-16"
 license: MIT
 repository-code: "https://github.com/jeffersondantas1982/SUAS_CADASTRO"
