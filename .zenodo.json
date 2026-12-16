@@ -1,0 +1,27 @@
+{
+  "title": "SUAS_CADASTRO (SCFV): Sistema Aberto de Cadastro e Gestão do Serviço de Convivência e Fortalecimento de Vínculos para Unidades CRAS do SUAS",
+  "upload_type": "software",
+  "description": "<p>O <strong>SUAS_CADASTRO (v1.0.0)</strong> é um sistema web gratuito e de código aberto para cadastro, controle de inscrições, emissão de fichas de atendimento e acompanhamento estatístico do <strong>Serviço de Convivência e Fortalecimento de Vínculos (SCFV)</strong> no âmbito do Sistema Único de Assistência Social (SUAS).</p><p>Desenvolvido em Node.js, Express, ExcelJS e SheetJS para execução 100% em rede local sem necessidade de banco de dados externo, reúne 5 formulários dedicados (Hitbox, Ballet, Karatê, Grupo de Idosos e Treino Funcional), validação de CPF e e-mail, máscaras automáticas (CPF, telefone e NIS), controle de usuários por perfil (Administrador e Operador), painel administrativo com busca e impressão de fichas, e exportação completa em planilha Excel (.xlsx).</p><p><em>Implantado em produção no CRAS da cidade de Santo Amaro do Maranhão e disponibilizado sob licença MIT para adoção gratuita por outros CRAS e Secretarias Municipais de Assistência Social do Brasil.</em></p>",
+  "creators": [
+    {
+      "name": "Dantas, Jefferson Carvalho",
+      "affiliation": "CRAS — Santo Amaro do Maranhão (SUAS)",
+      "orcid": "0000-0002-1446-3896"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "language": "por",
+  "version": "1.0.0",
+  "keywords": [
+    "SUAS",
+    "CRAS",
+    "SCFV",
+    "Assistência Social",
+    "Santo Amaro do Maranhão",
+    "Políticas Públicas",
+    "Software Livre",
+    "Node.js",
+    "LGPD"
+  ]
+}

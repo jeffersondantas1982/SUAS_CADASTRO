@@ -1,18 +1,28 @@
 {
   "name": "suas-cadastro-scfv",
   "version": "1.0.0",
-  "description": "Sistema de Cadastro SCFV - Santo Amaro do Maranhão",
+  "description": "Sistema web aberto de cadastro e gestão do Serviço de Convivência e Fortalecimento de Vínculos (SCFV) para CRAS e unidades do SUAS, implantado no CRAS de Santo Amaro do Maranhão.",
   "main": "server.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeffersondantas1982/SUAS_CADASTRO.git"
+  },
   "scripts": {
     "start": "node server.js",
     "dev": "nodemon server.js"
   },
   "keywords": [
+    "suas",
+    "cras",
     "scfv",
+    "assistencia-social",
     "cadastro",
-    "assistencia-social"
+    "santo-amaro-do-maranhao",
+    "software-livre",
+    "nodejs",
+    "exceljs"
   ],
-  "author": "Secretaria de Assistência Social - Santo Amaro do Maranhão",
+  "author": "Jefferson Carvalho Dantas",
   "license": "MIT",
   "dependencies": {
     "body-parser": "^1.20.2",
